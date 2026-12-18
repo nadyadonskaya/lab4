@@ -1,4 +1,7 @@
 Донская Надежда Эдуардовна
 main строка 1
 main строка 2
+HEAD
 изменение из main
+изменение из zad2
+81696a6 (feat: update first.txt in zad2)
